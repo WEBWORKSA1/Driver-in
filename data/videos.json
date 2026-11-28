@@ -1,12 +1,42 @@
 {
- "updated": "",
+ "updated": "2026-11-28",
  "note": "Checked daily by _build/refresh.py through YouTube oEmbed; removed videos are dropped and titles refreshed.",
  "items": [
-  {"id": "lDQ3-7-wAOI", "title": "Road safety awareness message", "channel": "Shared by MoRTH through PIB", "topic": "safety"},
-  {"id": "NRM7QOOHqIg", "title": "Road to Safety: panel discussion", "channel": "Sansad TV", "topic": "safety"},
-  {"id": "xrMqoWES0jw", "title": "Sadak Suraksha Abhiyan 2025 telethon", "channel": "CNN News18", "topic": "safety"},
-  {"id": "mXmqnSNRWQo", "title": "Keeping a safe following distance", "channel": "Recommended in Team-BHP's safe-driving guide", "topic": "driving"},
-  {"id": "pGp02Bdp9YI", "title": "Crash avoidance space on the highway", "channel": "Recommended in Team-BHP's safe-driving guide", "topic": "driving"},
-  {"id": "d0ENe2VuUHs", "title": "Handling sudden lane intrusions", "channel": "Recommended in Team-BHP's safe-driving guide", "topic": "driving"}
+  {
+   "id": "lDQ3-7-wAOI",
+   "title": "Short video on Road Safety - Akshay Kumar",
+   "channel": "PIB India",
+   "topic": "safety"
+  },
+  {
+   "id": "NRM7QOOHqIg",
+   "title": "Perspective: Road to Safety",
+   "channel": "Sansad TV",
+   "topic": "safety"
+  },
+  {
+   "id": "xrMqoWES0jw",
+   "title": "LIVE: The Grand Telethon Of Sadak Suraksha Abhiyan 2025",
+   "channel": "CNN-News18",
+   "topic": "safety"
+  },
+  {
+   "id": "mXmqnSNRWQo",
+   "title": "Queensland Road Rules – safe following distances",
+   "channel": "TMRQld",
+   "topic": "driving"
+  },
+  {
+   "id": "pGp02Bdp9YI",
+   "title": "Driving in India | Maintain lateral CAS when passing between two vehicles - or wait",
+   "channel": "Shamindra Sengupta",
+   "topic": "driving"
+  },
+  {
+   "id": "d0ENe2VuUHs",
+   "title": "Driving in India | Changing lanes without looking almost causes crash | Lane Discipline Tutorial-2",
+   "channel": "Shamindra Sengupta",
+   "topic": "driving"
+  }
  ]
 }

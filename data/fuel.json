@@ -1,21 +1,63 @@
 {
- "date": "2026-10-28",
- "date_label": "28 October 2026",
- "source": "goodreturns.in via HDFC Sky",
+ "date": "2026-11-28",
+ "date_label": "28 November 2026",
+ "source": "goodreturns.in",
  "cities": {
-  "Delhi": {"petrol": 102.12, "diesel": 95.20},
-  "Mumbai": {"petrol": 111.21, "diesel": 97.83},
-  "Kolkata": {"petrol": 113.51, "diesel": 99.82},
-  "Chennai": {"petrol": 107.76, "diesel": 99.55},
-  "Gurugram": {"petrol": 102.97, "diesel": 95.64},
-  "Noida": {"petrol": 101.96, "diesel": 95.44},
-  "Chandigarh": {"petrol": 101.54, "diesel": 89.47},
-  "Lucknow": {"petrol": 101.86, "diesel": 95.36},
-  "Jaipur": {"petrol": 113.19, "diesel": 98.25},
-  "Bengaluru": {"petrol": 111.68, "diesel": 99.56},
-  "Hyderabad": {"petrol": 116.15, "diesel": 104.23},
-  "Thiruvananthapuram": {"petrol": 115.49, "diesel": 104.40},
-  "Bhubaneswar": {"petrol": 108.97, "diesel": 100.68},
-  "Patna": {"petrol": 113.37, "diesel": 99.36}
+  "Delhi": {
+   "petrol": 102.12,
+   "diesel": 95.2
+  },
+  "Mumbai": {
+   "petrol": 111.21,
+   "diesel": 97.83
+  },
+  "Kolkata": {
+   "petrol": 113.51,
+   "diesel": 99.82
+  },
+  "Chennai": {
+   "petrol": 107.76,
+   "diesel": 99.55
+  },
+  "Gurugram": {
+   "petrol": 102.77,
+   "diesel": 95.44
+  },
+  "Noida": {
+   "petrol": 101.96,
+   "diesel": 95.44
+  },
+  "Chandigarh": {
+   "petrol": 101.54,
+   "diesel": 89.47
+  },
+  "Lucknow": {
+   "petrol": 102.23,
+   "diesel": 95.71
+  },
+  "Jaipur": {
+   "petrol": 113.19,
+   "diesel": 98.25
+  },
+  "Bengaluru": {
+   "petrol": 111.68,
+   "diesel": 99.56
+  },
+  "Hyderabad": {
+   "petrol": 116.15,
+   "diesel": 104.23
+  },
+  "Thiruvananthapuram": {
+   "petrol": 115.49,
+   "diesel": 104.41
+  },
+  "Bhubaneswar": {
+   "petrol": 108.97,
+   "diesel": 100.68
+  },
+  "Patna": {
+   "petrol": 113.37,
+   "diesel": 99.36
+  }
  }
 }
