@@ -25,7 +25,7 @@ BASE = "https://driver.in"
 ADSENSE = "ca-pub-6620975821265271"
 TODAY = dt.date.today()
 CONTACT_URL = "https://web.works/contact"
-SALE_TEXT = "contact, if you are interested in this website/domain name/Sponsorship/Advertisement/Partnership"
+SALE_TEXT = "contact, if you are interested in this website/development/Sponsorship/Advertisement/Partnership"
 
 PAGES = []  # dicts: path, title, desc, body, opts
 
