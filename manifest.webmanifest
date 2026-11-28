@@ -1,0 +1,17 @@
+{
+ "name": "Driver.in",
+ "short_name": "Driver.in",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#FFFFFF",
+ "theme_color": "#0F5C3A",
+ "lang": "en-IN",
+ "description": "Hire a driver, drive for a living, or get your licence in India.",
+ "icons": [
+  {
+   "src": "assets/img/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
