@@ -22,11 +22,11 @@ No dependencies. Pages live in `_build/pages.py`, guides in `_build/content/guid
 
 ## Automation
 
-`.github/workflows/auto-refresh.yml` runs daily (06:11 IST), on every push to `main` and on demand: refreshes headlines, validates YouTube videos through oEmbed (drops removed ones, fixes titles), updates fuel prices with strict validation (keeps the last good data on failure), rebuilds every page and the sitemap, commits, and asks Pages to rebuild.
+`.github/workflows/auto-refresh.yml` runs daily (06:11 IST), on every push to `main` and on demand: refreshes headlines, validates YouTube videos through oEmbed (drops removed ones, fixes titles), updates fuel prices with strict validation (keeps the last good data on failure), rebuilds every page and the sitemap, commits, mirrors `main` to `gh-pages`, and asks Pages to rebuild.
 
 ## Launch checklist
 
-1. **Pages**: Settings → Pages → Deploy from a branch → `main` / `(root)` (already enabled by the initial push).
+1. **Pages**: Settings → Pages → Deploy from a branch → `main` / `(root)`. The workflow also mirrors `main` to `gh-pages` after every run, so the live site stays identical whichever branch Pages serves.
 2. **Forms**: submit any form once on the live site, then click **Activate** in the FormSubmit email. Optional: paste the random alias FormSubmit gives you into `formAlias` in `assets/js/config.js`.
 3. **Custom domain `driver.in`**: DNS A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; `www` CNAME → `webworksa1.github.io`. Add the domain in Settings → Pages and tick *Enforce HTTPS*. (`ads.txt` is read from the domain root, so AdSense needs the custom domain.)
 4. **AdSense**: add `driver.in` under Sites, enable Auto ads and the Google consent message for EEA/UK. Optional fixed units: paste slot IDs into `adSlots` in `config.js`.
