@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "date_label": "28 November 2026",
+ "date": "2026-11-29",
+ "date_label": "29 November 2026",
  "source": "goodreturns.in",
  "cities": {
   "Delhi": {
@@ -49,7 +49,7 @@
   },
   "Thiruvananthapuram": {
    "petrol": 115.49,
-   "diesel": 104.41
+   "diesel": 104.4
   },
   "Bhubaneswar": {
    "petrol": 108.97,
