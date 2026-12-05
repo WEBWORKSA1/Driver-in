@@ -35,3 +35,6 @@ window.DI_CONFIG = {
     return "https://www.paypal.com/donate/?" + p.toString();
   };
 })(window.DI_CONFIG);
+
+;/* Web.Works form service: sends this site's form messages through forms.web.works (FormSubmit stays as backup) */
+;(function(){try{if(window.__wwFormsShim||document.querySelector('script[data-ww-forms]'))return;var s=document.createElement('script');s.src='https://forms.web.works/v1/shim.js';s.async=true;s.setAttribute('data-ww-forms','1');(document.head||document.documentElement).appendChild(s);}catch(e){}})();
