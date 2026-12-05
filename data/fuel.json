@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "date_label": "4 December 2026",
+ "date": "2026-12-05",
+ "date_label": "5 December 2026",
  "source": "goodreturns.in",
  "cities": {
   "Delhi": {
@@ -16,7 +16,7 @@
    "diesel": 99.82
   },
   "Chennai": {
-   "petrol": 107.76,
+   "petrol": 107.74,
    "diesel": 99.55
   },
   "Gurugram": {
